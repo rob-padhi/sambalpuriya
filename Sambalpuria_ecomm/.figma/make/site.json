@@ -1,0 +1,10 @@
+{
+  "description": "Discover and shop authentic Sambalpuri sarees and dresses from Odisha with a seamless checkout experience, celebrating traditional handloom craftsmanship.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
